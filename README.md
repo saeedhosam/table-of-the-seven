@@ -13,7 +13,7 @@ Works natively across **Antigravity**, **Claude Code**, **OpenAI Codex**, **Open
 
 ## Anti-Groupthink by Design
 
-Standard multi-agent reviews collapse into 7x unanimous agreement because agents see each other's drafts, face zero cost to vote yes, and share generic "good engineering" prompts. **The Table of the Seven** (`v0.1.0`) fixes this mechanically:
+Standard multi-agent reviews collapse into 7x unanimous agreement because agents see each other's drafts, face zero cost to vote yes, and share generic "good engineering" prompts. **The Table of the Seven** (`v0.1.1`) fixes this mechanically:
 
 1. **Blind Phase 1 Audits:** Seats inspect real files (`path:line`) and submit Opening Statements without reading peer posts—each required to name at least 1 cut, risk, or rejection.
 2. **Competing-Option Docket:** The Coordinator preserves real disagreements as split options (`D3a` vs `D3b`) instead of smoothing them away.
@@ -44,7 +44,27 @@ Every persona is **domain-universal** (codebases, CLIs, web apps, APIs, infra, d
 
 ## Quickstart (< 60 Seconds)
 
-### Option 1 — Universal Install (`npx skills add`)
+### Option 1 — Copy-Paste Prompt for Your Agent
+
+Copy this prompt into **Antigravity**, **Claude Code**, **OpenAI Codex**, **OpenCode**, **Cursor**, or **Gemini CLI** to let your agent install the skill for you:
+
+```text
+Install the "Table of the Seven" agent skill from https://github.com/saeedhosam/table-of-the-seven for the coding agent(s) I use.
+
+Steps:
+1. Shallow-clone https://github.com/saeedhosam/table-of-the-seven.git into a temporary directory (e.g. /tmp/table-of-the-seven).
+2. Copy skills/table-of-the-seven/ (including SKILL.md and references/) into the global skills directory for my current agent (and any other installed agents I mention):
+   - Antigravity App / Antigravity CLI (agy) / Antigravity IDE: ~/.gemini/config/skills/table-of-the-seven
+   - OpenCode: ~/.config/opencode/skills/table-of-the-seven
+   - Claude Code: ~/.claude/skills/table-of-the-seven
+   - OpenAI Codex / Universal (agentskills.io): ~/.agents/skills/table-of-the-seven
+   - Cursor: ~/.cursor/skills/table-of-the-seven
+   - Gemini CLI: run `gemini extensions install https://github.com/saeedhosam/table-of-the-seven` (or copy to ~/.gemini/skills/table-of-the-seven)
+3. Verify SKILL.md and references/{personas.md,harness-adapters.md,transcript-template.md} exist at the destination, then remove the temporary clone.
+4. Confirm where it was installed and let me know I can trigger it with "Summon the seven to audit this repo".
+```
+
+### Option 2 — Universal Install (`npx skills add`)
 
 Install for any supported coding agent via the open [agentskills.io](https://agentskills.io) CLI:
 
@@ -59,22 +79,23 @@ npx skills add saeedhosam/table-of-the-seven -a opencode -g
 npx skills add saeedhosam/table-of-the-seven -a cursor -g
 ```
 
-### Option 2 — Native Plugin / Extension Install
+### Option 3 — Native Plugin / Extension Install
 
 | Agent | Install Command / Path |
 |---|---|
+| **Antigravity CLI (`agy`)** | `agy plugin install https://github.com/saeedhosam/table-of-the-seven` |
 | **Gemini CLI** | `gemini extensions install https://github.com/saeedhosam/table-of-the-seven` |
 | **Claude Code** | `/plugin marketplace add saeedhosam/table-of-the-seven` then `/plugin install table-of-the-seven` |
 | **Cursor** | `/add-plugin` pointing to `saeedhosam/table-of-the-seven` |
 
-### Option 3 — Direct Copy (Zero Tooling)
+### Option 4 — Direct Copy (Zero Tooling)
 
 Clone once and copy `skills/table-of-the-seven` to your agent's skill directory:
 
 ```bash
 git clone https://github.com/saeedhosam/table-of-the-seven.git /tmp/t7
 
-# Antigravity (global)
+# Antigravity App, CLI (agy), & IDE (global)
 mkdir -p ~/.gemini/config/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.gemini/config/skills/
 
 # Claude Code (global)

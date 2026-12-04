@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-04
+
+- Added a copy-pasteable agent installation prompt (`Option 1`) in `README.md` so users can paste one prompt to have any coding agent install the skill automatically.
+- Added Antigravity CLI (`agy`) native plugin install command and clarified the shared `~/.gemini/config/skills/` path across Antigravity App, CLI, and IDE.
+- Updated `scripts/validate-repo.sh` to enforce manifest version parity dynamically against `SKILL.md` frontmatter `metadata.version`.
+
 ## 0.1.0 — 2026-12-04
 
 Initial public release of **The Table of the Seven**, redesigned through a live 7-seat self-audit to eliminate unanimous groupthink and run portably across coding agents:

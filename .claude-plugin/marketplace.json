@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "table-of-the-seven",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Adversarial 7-seat engineering council skill with blind audits, scarce-budget voting, and binding vetoes.",
       "source": "./"
     }

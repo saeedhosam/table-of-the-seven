@@ -63,7 +63,9 @@ if compat_m:
     assert len(compat) <= 500, f"Compatibility length {len(compat)} > 500"
 
 assert re.search(r"^license:\s*MIT\s*$", fm_text, re.M), "Frontmatter missing 'license: MIT'"
-assert re.search(r'^\s+version:\s*"0\.1\.0"\s*$', fm_text, re.M), "Frontmatter metadata.version must be 0.1.0"
+ver_m = re.search(r'^\s+version:\s*"(\d+\.\d+\.\d+)"\s*$', fm_text, re.M)
+assert ver_m, "Frontmatter missing valid metadata.version (semver X.Y.Z)"
+version = ver_m.group(1)
 
 # Relative Markdown links inside SKILL.md
 for link in re.findall(r"\]\((\./[^)]+)\)", text):
@@ -84,11 +86,11 @@ for mpath in manifests:
     data = json.loads(mpath.read_text(encoding="utf-8"))
     assert data.get("name") == "table-of-the-seven", f"{mpath}: name != table-of-the-seven"
     if "version" in data:
-        assert data["version"] == "0.1.0", f"{mpath}: version != 0.1.0"
+        assert data["version"] == version, f"{mpath}: version {data['version']} != {version}"
     if mpath.name == "marketplace.json":
         plugins = data.get("plugins", [])
         assert len(plugins) == 1 and plugins[0].get("source") == "./"
-        assert plugins[0].get("version") == "0.1.0"
+        assert plugins[0].get("version") == version, f"{mpath}: plugins[0].version != {version}"
     if mpath.name == "gemini-extension.json":
         skills = data.get("skills", [])
         assert "skills/table-of-the-seven" in skills
