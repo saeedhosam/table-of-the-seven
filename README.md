@@ -68,50 +68,122 @@ Steps:
 
 Install for any supported coding agent via the open [agentskills.io](https://agentskills.io) CLI:
 
-```bash
-# Interactive multi-agent install
-npx skills add saeedhosam/table-of-the-seven
+- **Interactive multi-agent install:**
 
-# Or target a specific agent globally (-g)
+```bash
+npx skills add saeedhosam/table-of-the-seven
+```
+
+- **Claude Code (global):**
+
+```bash
 npx skills add saeedhosam/table-of-the-seven -a claude-code -g
+```
+
+- **OpenAI Codex (global):**
+
+```bash
 npx skills add saeedhosam/table-of-the-seven -a codex -g
+```
+
+- **OpenCode (global):**
+
+```bash
 npx skills add saeedhosam/table-of-the-seven -a opencode -g
+```
+
+- **Cursor (global):**
+
+```bash
 npx skills add saeedhosam/table-of-the-seven -a cursor -g
 ```
 
 ### Option 3 — Native Plugin / Extension Install
 
-| Agent | Install Command / Path |
-|---|---|
-| **Antigravity CLI (`agy`)** | `agy plugin install https://github.com/saeedhosam/table-of-the-seven` |
-| **Gemini CLI** | `gemini extensions install https://github.com/saeedhosam/table-of-the-seven` |
-| **Claude Code** | `/plugin marketplace add saeedhosam/table-of-the-seven` then `/plugin install table-of-the-seven` |
-| **Cursor** | `/add-plugin` pointing to `saeedhosam/table-of-the-seven` |
+- **Antigravity CLI (`agy`):**
+
+```bash
+agy plugin install https://github.com/saeedhosam/table-of-the-seven
+```
+
+- **Gemini CLI:**
+
+```bash
+gemini extensions install https://github.com/saeedhosam/table-of-the-seven
+```
+
+- **Claude Code** (run each slash command in order):
+
+```text
+/plugin marketplace add saeedhosam/table-of-the-seven
+```
+
+```text
+/plugin install table-of-the-seven
+```
+
+- **Cursor** (run `/add-plugin` and point it to the repository):
+
+```text
+/add-plugin
+```
+
+Repository:
+
+```text
+saeedhosam/table-of-the-seven
+```
 
 ### Option 4 — Direct Copy (Zero Tooling)
 
-Clone once and copy `skills/table-of-the-seven` to your agent's skill directory:
+**1. Clone once:**
 
 ```bash
-git clone https://github.com/saeedhosam/table-of-the-seven.git /tmp/t7
+git clone --depth 1 https://github.com/saeedhosam/table-of-the-seven.git /tmp/t7
+```
 
-# Antigravity App, CLI (agy), & IDE (global)
+**2. Copy into your agent's skill directory:**
+
+- **Antigravity App, CLI (`agy`), & IDE (global):**
+
+```bash
 mkdir -p ~/.gemini/config/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.gemini/config/skills/
+```
 
-# Claude Code (global)
-mkdir -p ~/.claude/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.claude/skills/
+- **OpenCode (global):**
 
-# OpenAI Codex / Universal cross-agent (global)
-mkdir -p ~/.agents/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.agents/skills/
-
-# OpenCode (global)
+```bash
 mkdir -p ~/.config/opencode/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.config/opencode/skills/
+```
 
-# Cursor (global)
+- **Claude Code (global):**
+
+```bash
+mkdir -p ~/.claude/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.claude/skills/
+```
+
+- **OpenAI Codex / Universal cross-agent (global):**
+
+```bash
+mkdir -p ~/.agents/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.agents/skills/
+```
+
+- **Cursor (global):**
+
+```bash
 mkdir -p ~/.cursor/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.cursor/skills/
+```
 
-# Project-local (shared with your team in any repo)
+- **Project-local (shared with your team in any repo):**
+
+```bash
 mkdir -p .agents/skills && cp -r /tmp/t7/skills/table-of-the-seven .agents/skills/
+```
+
+**3. Clean up the temporary clone (optional):**
+
+```bash
+rm -rf /tmp/t7
 ```
 
 ---
