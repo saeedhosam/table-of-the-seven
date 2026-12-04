@@ -1,0 +1,21 @@
+changelog:
+  categories:
+    - title: Features & Protocol Improvements
+      labels:
+        - enhancement
+        - feat
+    - title: Bug Fixes
+      labels:
+        - bug
+        - fix
+    - title: Documentation & Packaging
+      labels:
+        - documentation
+        - docs
+    - title: Maintenance & CI
+      labels:
+        - chore
+        - ci
+    - title: Other Changes
+      labels:
+        - "*"

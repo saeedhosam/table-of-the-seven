@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report broken agent discovery, protocol stalls, or manifest issues.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: harness
+    attributes:
+      label: Coding Agent / Harness
+      options:
+        - Antigravity
+        - Claude Code
+        - OpenAI Codex
+        - OpenCode
+        - Cursor
+        - Gemini CLI
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Execution Tier
+      options:
+        - Tier 1 (Native Swarm / Agent Teams)
+        - Tier 2 (Parallel Read-Only Subagents)
+        - Tier 3 (Single-Agent Fallback)
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (e.g., unanimous groupthink, stall, failed manifest install).
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce / Prompt used
+      description: Include the prompt, installation method, and any relevant output.
+    validations:
+      required: true

@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a protocol improvement, harness adapter, or packaging update.
+title: "[feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Explain the real workflow gap or friction observed.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Remember this repo keeps the distributed skill 100% zero-dependency Markdown.
+    validations:
+      required: true

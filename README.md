@@ -1,5 +1,10 @@
 # The Table of the Seven
 
+[![CI](https://github.com/saeedhosam/table-of-the-seven/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedhosam/table-of-the-seven/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/saeedhosam/table-of-the-seven)](https://github.com/saeedhosam/table-of-the-seven/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Agent Skills](https://img.shields.io/badge/agentskills.io-compatible-brightgreen.svg)](https://agentskills.io)
+
 An adversarial **7-seat engineering council** skill for AI coding agents. Instead of seven agreeable personas rubber-stamping the same answer, **The Table of the Seven** enforces blind audits, structural rivalries, scarce `IMPLEMENT` budgets, mandatory `PERISH` cuts, and binding in-domain vetoes—ending in a crisp **Decree of the Seven** (`Implement Now`, `Postpone`, `Perish from Existence`).
 
 Works natively across **Antigravity**, **Claude Code**, **OpenAI Codex**, **OpenCode**, **Cursor**, **Gemini CLI**, and single-agent sessions with **zero runtime dependencies**.
@@ -144,7 +149,7 @@ table-of-the-seven/
 
 ## Contributing & Validation
 
-Run the static repository checks before committing any changes:
+See [CONTRIBUTING.md](./CONTRIBUTING.md) and [CHANGELOG.md](./CHANGELOG.md). Run the static repository checks before committing any changes:
 
 ```bash
 ./scripts/validate-repo.sh
