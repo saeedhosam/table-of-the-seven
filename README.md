@@ -147,37 +147,43 @@ git clone --depth 1 https://github.com/saeedhosam/table-of-the-seven.git /tmp/t7
 - **Antigravity App, CLI (`agy`), & IDE (global):**
 
 ```bash
-mkdir -p ~/.gemini/config/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.gemini/config/skills/
+mkdir -p ~/.gemini/config/skills
+cp -r /tmp/t7/skills/table-of-the-seven ~/.gemini/config/skills/
 ```
 
 - **OpenCode (global):**
 
 ```bash
-mkdir -p ~/.config/opencode/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.config/opencode/skills/
+mkdir -p ~/.config/opencode/skills
+cp -r /tmp/t7/skills/table-of-the-seven ~/.config/opencode/skills/
 ```
 
 - **Claude Code (global):**
 
 ```bash
-mkdir -p ~/.claude/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.claude/skills/
+mkdir -p ~/.claude/skills
+cp -r /tmp/t7/skills/table-of-the-seven ~/.claude/skills/
 ```
 
 - **OpenAI Codex / Universal cross-agent (global):**
 
 ```bash
-mkdir -p ~/.agents/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.agents/skills/
+mkdir -p ~/.agents/skills
+cp -r /tmp/t7/skills/table-of-the-seven ~/.agents/skills/
 ```
 
 - **Cursor (global):**
 
 ```bash
-mkdir -p ~/.cursor/skills && cp -r /tmp/t7/skills/table-of-the-seven ~/.cursor/skills/
+mkdir -p ~/.cursor/skills
+cp -r /tmp/t7/skills/table-of-the-seven ~/.cursor/skills/
 ```
 
 - **Project-local (shared with your team in any repo):**
 
 ```bash
-mkdir -p .agents/skills && cp -r /tmp/t7/skills/table-of-the-seven .agents/skills/
+mkdir -p .agents/skills
+cp -r /tmp/t7/skills/table-of-the-seven .agents/skills/
 ```
 
 **3. Clean up the temporary clone (optional):**
