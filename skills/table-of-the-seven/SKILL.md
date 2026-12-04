@@ -14,7 +14,7 @@ compatibility: >-
   Gemini CLI, and single-agent fallback. Zero runtime dependencies.
 metadata:
   author: saeedhosam
-  version: "2.0.0"
+  version: "0.1.0"
 ---
 
 # The Table of the Seven

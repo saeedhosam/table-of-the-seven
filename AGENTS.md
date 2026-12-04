@@ -1,6 +1,6 @@
 # Repository Instructions (`table-of-the-seven`)
 
-This repository packages the **Table of the Seven** (`v2.0.0`) skill cleanly across coding agents with **zero runtime dependencies**.
+This repository packages the **Table of the Seven** (`v0.1.0`) skill cleanly across coding agents with **zero runtime dependencies**.
 
 ## Architectural Rules
 

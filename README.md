@@ -11,9 +11,9 @@ Works natively across **Antigravity**, **Claude Code**, **OpenAI Codex**, **Open
 
 ---
 
-## Why v2.0.0 Exists (Anti-Groupthink by Design)
+## Anti-Groupthink by Design
 
-Standard multi-agent reviews collapse into 7x unanimous agreement because agents see each other's drafts, face zero cost to vote yes, and share generic "good engineering" prompts. **v2.0.0** fixes this mechanically:
+Standard multi-agent reviews collapse into 7x unanimous agreement because agents see each other's drafts, face zero cost to vote yes, and share generic "good engineering" prompts. **The Table of the Seven** (`v0.1.0`) fixes this mechanically:
 
 1. **Blind Phase 1 Audits:** Seats inspect real files (`path:line`) and submit Opening Statements without reading peer posts—each required to name at least 1 cut, risk, or rejection.
 2. **Competing-Option Docket:** The Coordinator preserves real disagreements as split options (`D3a` vs `D3b`) instead of smoothing them away.
