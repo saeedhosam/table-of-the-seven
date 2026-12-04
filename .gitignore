@@ -1,0 +1,8 @@
+.DS_Store
+*.swp
+*.swo
+.table-of-the-seven/
+.council/
+node_modules/
+__pycache__/
+*.pyc

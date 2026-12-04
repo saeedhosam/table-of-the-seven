@@ -1,0 +1,15 @@
+{
+  "name": "table-of-the-seven",
+  "owner": {
+    "name": "saeedhosam",
+    "url": "https://github.com/saeedhosam"
+  },
+  "plugins": [
+    {
+      "name": "table-of-the-seven",
+      "version": "2.0.0",
+      "description": "Adversarial 7-seat engineering council skill with blind audits, scarce-budget voting, and binding vetoes.",
+      "source": "./"
+    }
+  ]
+}
